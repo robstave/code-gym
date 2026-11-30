@@ -33,6 +33,7 @@
 - [Optimistic locking](databases-and-storage/optimistic-locking/readme.md)
 - [Pessimistic locking](databases-and-storage/pessimistic-locking/readme.md)
 - [Database migrations](databases-and-storage/database-migrations/readme.md)
+- [Transactional outbox pattern](messaging-and-data-integration/outbox-pattern/readme.md)
 
 ## Messaging and data integration
 
@@ -63,3 +64,4 @@
 - [API gateways](microservices/api-gateways/readme.md)
 - [Service communication](microservices/service-communication/readme.md)
 - [Sagas](microservices/sagas/readme.md)
+- [CQRS](microservices/cqrs/readme.md)
