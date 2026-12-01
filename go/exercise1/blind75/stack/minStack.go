@@ -6,7 +6,7 @@ type MinStack struct {
 }
 
 func Constructor() MinStack {
-	return MinStack{}
+	return MinStack{values: []int{}}
 }
 
 func min(a, b int) int {
