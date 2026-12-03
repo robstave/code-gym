@@ -6,6 +6,16 @@ import (
 )
 
 func TestIsPalindrome(t *testing.T) {
+	testPalindrome(t, isPalindrome)
+}
+
+func TestIsPalindrome2(t *testing.T) {
+	testPalindrome(t, isPalindrome2)
+}
+
+func testPalindrome(t *testing.T, palindrome func(string) bool) {
+	t.Helper()
+
 	tests := []struct {
 		name string
 		s    string
@@ -27,8 +37,8 @@ func TestIsPalindrome(t *testing.T) {
 
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			if got := isPalindrome(tt.s); got != tt.want {
-				t.Errorf("isPalindrome(%q) = %t, want %t", tt.s, got, tt.want)
+			if got := palindrome(tt.s); got != tt.want {
+				t.Errorf("palindrome(%q) = %t, want %t", tt.s, got, tt.want)
 			}
 		})
 	}
