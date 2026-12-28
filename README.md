@@ -5,6 +5,11 @@
 A personal repository for practicing coding exercises and improving programming skills.
 
 
+## Interview prep
+
+- [System design](system-design/quickies/readme.md)
+- [AI engineering](ai-engineering/readme.md)
+
 ## Purpose
 
 This repository serves as a collection of coding exercises, algorithm implementations, and programming challenges from various sources like:
