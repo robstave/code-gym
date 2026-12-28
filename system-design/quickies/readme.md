@@ -1,5 +1,16 @@
 # System Design Concepts
 
+## Quick interview hints
+
+| Symptom | First idea | Ask next |
+| --- | --- | --- |
+| Slow reads | Add a [cache](caching/caching-strategies/readme.md). | Do reads repeat? How stale can the data be? |
+| Slow writes | Queue work that can wait. | Can we acknowledge receipt before completion? A queue absorbs bursts, but workers still need to keep up. |
+| High traffic | Put a [load balancer](performance-and-latency/load-balancing/readme.md) in front of multiple instances. | Is the bottleneck in the app or a shared dependency? |
+| Database overloaded by reads | Add a read replica. | Can these reads tolerate [replication lag](databases-and-storage/replication-lag/readme.md)? |
+| Large or popular files | Store files in object storage and serve them through a CDN. | Who can access them? How long can edge copies stay cached? |
+| Requests fail or hang | Set [timeouts](resilience-and-traffic-management/timeouts/readme.md), limit [retries](resilience-and-traffic-management/retry-backoff-jitter/readme.md) and log request IDs. | Is the failure transient and the operation safe to repeat? |
+
 ## Performance and latency
 
 - [p95 and p99 latency](performance-and-latency/percentile-latency/readme.md)
