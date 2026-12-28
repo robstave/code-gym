@@ -7,6 +7,7 @@ A personal repository for practicing coding exercises and improving programming 
 
 ## Interview prep
 
+- [Object-oriented programming](oop/readme.md)
 - [System design](system-design/quickies/readme.md)
 - [AI engineering](ai-engineering/readme.md)
 
