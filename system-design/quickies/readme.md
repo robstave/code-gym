@@ -23,6 +23,10 @@
 | Fast on average, slow for real users | [p95 and p99 latency](performance-and-latency/percentile-latency/readme.md) | Which endpoint has the longest tail? |
 | One request, twelve services, no clue | [Correlation IDs and tracing](observability-and-reliability/correlation-ids-and-tracing/readme.md) | Does the trace survive the queue hop? |
 
+## Authentication and authorization
+
+- [OAuth, OpenID Connect and JWT from login to logout](security/oauth-oidc-jwt/readme.md)
+
 ## Performance and latency
 
 - [p95 and p99 latency](performance-and-latency/percentile-latency/readme.md)
