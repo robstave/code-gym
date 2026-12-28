@@ -10,6 +10,18 @@
 | Database overloaded by reads | Add a read replica. | Can these reads tolerate [replication lag](databases-and-storage/replication-lag/readme.md)? |
 | Large or popular files | Store files in object storage and serve them through a CDN. | Who can access them? How long can edge copies stay cached? |
 | Requests fail or hang | Set [timeouts](resilience-and-traffic-management/timeouts/readme.md), limit [retries](resilience-and-traffic-management/retry-backoff-jitter/readme.md) and log request IDs. | Is the failure transient and the operation safe to repeat? |
+| Clicked twice, charged twice | [Idempotency keys](messaging-and-data-integration/idempotency-keys/readme.md) | Do retries reuse the same key for the same purchase? |
+| Everyone retries at once | [Retry with backoff and jitter](resilience-and-traffic-management/retry-backoff-jitter/readme.md) | How many attempts fit the deadline? |
+| One bad message keeps coming back | [Dead-letter queues](messaging-and-data-integration/dead-letter-queues/readme.md) | Who fixes and replays it safely? |
+| The order saved, but the event vanished | [Transactional outbox pattern](messaging-and-data-integration/outbox-pattern/readme.md) | Can we save the order and pending event in one transaction? |
+| Producers sprint, consumers crawl | [Backpressure](resilience-and-traffic-management/backpressure/readme.md) | Can producers slow down when the queue fills? |
+| One client eats all the capacity | [Rate limiting](resilience-and-traffic-management/rate-limiting/readme.md) | Should the quota apply per user or per tenant? |
+| One flaky dependency takes down checkout | [Circuit breakers](resilience-and-traffic-management/circuit-breakers/readme.md) | What can checkout safely do while the circuit is open? |
+| One cache miss triggers a thousand queries | [Cache stampede protection](caching/cache-stampede-protection/readme.md) | Can concurrent callers share one refresh per key? |
+| Two editors, one lost update | [Optimistic locking](databases-and-storage/optimistic-locking/readme.md) | What happens when the version check fails? |
+| One shard is melting, the others are bored | [Hot partitions](databases-and-storage/hot-partitions/readme.md) | Which key gets most of the traffic? |
+| Fast on average, slow for real users | [p95 and p99 latency](performance-and-latency/percentile-latency/readme.md) | Which endpoint has the longest tail? |
+| One request, twelve services, no clue | [Correlation IDs and tracing](observability-and-reliability/correlation-ids-and-tracing/readme.md) | Does the trace survive the queue hop? |
 
 ## Performance and latency
 
