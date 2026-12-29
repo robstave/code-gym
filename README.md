@@ -11,6 +11,11 @@ A personal repository for practicing coding exercises and improving programming 
 - [System design](system-design/quickies/readme.md)
 - [AI engineering](ai-engineering/readme.md)
 
+### Interview reading
+
+- [Software Engineering Interview Best Practices — What Actually Gets You Hired](https://codefarm0.medium.com/software-engineering-interview-best-practices-what-actually-gets-you-hired-ea96feb0f2a6) · Codefarm0 on Medium
+  - Practice reminder for system design interviews — explain the constraint, the choice, and the tradeoff.
+
 ## Purpose
 
 This repository serves as a collection of coding exercises, algorithm implementations, and programming challenges from various sources like:
