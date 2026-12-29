@@ -1,8 +1,12 @@
 # System Design Concepts
 
+> **Every system design choice has a tradeoff.** State the constraint, explain what you gain and what you give up, then say what would change your mind.
+
+“I’d cache the catalog because reads repeat and a minute of staleness is acceptable. That reduces database load at the cost of freshness. At checkout, I’d verify the price against the source of truth.”
+
 ## Quick interview hints
 
-| Symptom | First idea | Ask next |
+| Symptom | Option to consider | Ask next |
 | --- | --- | --- |
 | Slow reads | Add a [cache](caching/caching-strategies/readme.md). | Do reads repeat? How stale can the data be? |
 | Slow writes | Queue work that can wait. | Can we acknowledge receipt before completion? A queue absorbs bursts, but workers still need to keep up. |
