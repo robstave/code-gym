@@ -4,6 +4,18 @@ function ListNode(val, next) {
   this.next = next === undefined ? null : next;
 }
 
+function prettyPrint(head) {
+  const values = [];
+  let current = head;
+
+  while (current !== null) {
+    values.push(current.val);
+    current = current.next;
+  }
+
+  console.log(JSON.stringify(values));
+}
+
 /**
  * @param {ListNode} l1
  * @param {ListNode} l2
@@ -58,8 +70,6 @@ var sum = function (l1, l2) {
       carry = 0;
     }
 
-    console.log(sum, carry);
-
     let ptr = new ListNode(sum);
     if (solutionHead == null) {
       solutionHead = ptr;
@@ -78,4 +88,4 @@ var sum = function (l1, l2) {
   return solutionHead;
 };
 
-console.log(sum(number1a, number2a));
+prettyPrint(sum(number1a, number2a));
