@@ -4,6 +4,17 @@ const { isDeepStrictEqual } = require("node:util");
 // Remove the last digit on each pass using integer division by 10.
 // The number 0 has one digit.
 const countDigits = number => {
+  
+  let count = 0
+
+  do {
+    count= count + 1
+    number = Math.floor(number / 10)
+  } while ( number > 0)
+
+
+
+  return count
 };
 
 const cases = [

@@ -3,6 +3,14 @@ const { isDeepStrictEqual } = require("node:util");
 // Loop over Object.entries(stock) and unpack each product name and quantity.
 // Return the names of products with zero stock in the order you encounter them.
 const soldOut = stock => {
+  let outOfStock = []
+  for ( const [key, value] of Object.entries(stock)){
+
+    if ( value == 0 ) {
+      outOfStock.push(key)
+    }
+  }
+  return outOfStock
 };
 
 const cases = [

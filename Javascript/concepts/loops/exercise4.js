@@ -2,12 +2,21 @@ const { isDeepStrictEqual } = require("node:util");
 
 // Use for...of and destructure each order into price and quantity.
 // Return the total cost of all orders. Each cost is price times quantity.
-const totalCost = orders => {
+const totalCost = (orders) => {
+  let cost = 0;
+
+  for (let order of orders) {
+    cost = cost + order.price * order.quantity;
+  }
+  return cost;
 };
 
 const cases = [
   {
-    orders: [{ price: 5, quantity: 3 }, { price: 8, quantity: 2 }],
+    orders: [
+      { price: 5, quantity: 3 },
+      { price: 8, quantity: 2 },
+    ],
     expected: 31,
   },
   { orders: [{ price: 7, quantity: 0 }], expected: 0 },

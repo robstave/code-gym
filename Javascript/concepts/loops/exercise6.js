@@ -2,7 +2,13 @@ const { isDeepStrictEqual } = require("node:util");
 
 // Use for...of with seats.entries() to get each index and seat object.
 // Return the first available seat's number, starting at 1. Return -1 if none are open.
-const firstOpenSeat = seats => {
+const firstOpenSeat = (seats) => {
+  for (let [index, seat] of seats.entries()) {
+    if (seat.open) {
+      return index + 1;
+    }
+  }
+  return -1;
 };
 
 const cases = [

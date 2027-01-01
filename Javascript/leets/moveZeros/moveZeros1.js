@@ -29,7 +29,7 @@ var moveZeroes = function (nums) {
 
   for (let i = 0; i < l; i++) {
     if (nums[i] !== 0) {
-      if (pointer !== i) {
+      if (pointer !== i) {  // skip swap if same...not needed
         [nums[pointer], nums[i]] = [nums[i], nums[pointer]];
       }
       pointer++;

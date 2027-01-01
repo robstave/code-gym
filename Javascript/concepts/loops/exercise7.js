@@ -13,7 +13,15 @@ class Ticket {
 
 // Loop over the Ticket instances and call isValid() on each one.
 // Return the IDs of valid tickets in their original order.
-const validIds = tickets => {
+const validIds = (tickets) => {
+  validTicketIds = [];
+  for (let ticket of tickets) {
+    if (ticket.isValid()) {
+      validTicketIds.push(ticket.id);
+    }
+  }
+
+  return validTicketIds;
 };
 
 const cases = [
