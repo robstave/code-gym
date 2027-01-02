@@ -7,6 +7,9 @@ const assert = require("node:assert/strict");
 function threeSum(nums) {
   let results = [];
 
+  // sort first so you can do two pointer on the remaining so that 
+  // num[i] + num[l] + num[r] is zero
+  // note...you gotta sort this way or you have string sorting1
   nums = nums.sort((a, b) => {
     return a - b;
   });
